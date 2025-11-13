@@ -94,12 +94,16 @@ router.get('/:id', async (req, res) => {
  *             properties:
  *               id:
  *                 type: string
+ *                 example: "1"
  *               categoryName:
  *                 type: string
+ *                 example: "Salud"
  *               description:
  *                 type: string
+ *                 example: "Productos para cuidado personal"
  *               active:
  *                 type: boolean
+ *                 example: true
  *     responses:
  *       201:
  *         description: Categoría creada exitosamente

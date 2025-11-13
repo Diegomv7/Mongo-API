@@ -12,7 +12,7 @@ const swaggerDefinition = {
   },
   servers: [
     {
-      url: 'http://localhost:3000', //URL base de la API
+      url: '/', //URL base de la API
       description: 'Servidor de desarrollo',
     },
   ],

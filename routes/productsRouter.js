@@ -28,9 +28,9 @@ const service = new productsServices();
  *                    type: number
  *                  image:
  *                    type: string
- *                  categoryId:
+ *                  category:
  *                    type: string
- *                  brandId:
+ *                  brand:
  *                    type: string
  */
 router.get('/', async (req, res) => {
@@ -203,6 +203,9 @@ router.get('/brand/:brandId', async (req, res) => {
  *           schema:
  *             type: object
  *             properties:
+ *               id:
+ *                 type: string
+ *                 example: "1"
  *               productName:
  *                 type: string
  *                 example: "Mouse inalámbrico"
