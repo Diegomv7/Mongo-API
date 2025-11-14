@@ -177,11 +177,14 @@ router.patch('/:id', async (req, res) => {
  */
 router.delete('/:id', async (req, res) => {
   const { id } = req.params;
-  const deletedCategory = await service.delete(id);
-  if (!deletedCategory) {
-    return res.status(404).json({ message: 'Category not found' });
+  const result = await service.delete(id);
+  if (result.status === 400) {
+    return res.status(400).json({ message: result.message });
   }
-    res.json({ message: 'Category deleted successfully' });
+  if (result.status === 404) {
+    return res.status(404).json({ message: result.message });
+  }
+    res.json({ message: 'Category deleted successfully', data: result });
 });
 
 module.exports = router;
